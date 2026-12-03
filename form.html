@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form</title>
+</head>
+<body>
+    <header style="background-color: darkgreen"> <!-- <header> тааг нь баримтын толгой хэсгийг тодорхойлно-->
+        <h1 style="color: whitesmoke; text-align: center;">HTML Симантик болон форм таагуудтай ажиллах жишээ</h1>
+    </header>
+    <nav style="background: green;"> <!-- <nav> тааг нь холбоосуудын байршлыг тодорхойлно-->
+        <a style="color: white;" href="https://muls.edu.mn">Нүүр хуудас</a> |
+        <a style="color: white;" href="https://muls.edu.mnview.php?value=ZW5jb2RldXNlcmlkMQ==">Бидний тухай</a> |
+        <a style="color: white;" href="https://muls.edu.mnview.php?value=ZW5jb2RldXNlcmlkMW==">Сургалт</a>
+        
+    </nav>
+    <form action="http://muls.edu.mn" target="blank"> <!--Нэвтрэх товч дээр дарахад боловсруулалт хийх холбоос-->
+        <h3>НЭВТРЭХ ХЭСЭГ</h3>
+        <label for="ovog">Овог:</label><br>
+        <input type="text" id="ovog" name="ovog" placeholder="Та овогоо бичнэ үү" value=""><br>
+        <!-- placeholder="Та овогоо бичнэ үү" энэ нь input цонхонд ямар текст оруулах тайлбар-->
+        <label for="ner">Нэр:</label><br>
+        <input type="text" id="ner" name="ner" placeholder="Та нэрээ бичнэ үү" value=""><br><br>
+        <textarea name="message" rows="15" cols="35"> </textarea>
+        <br><br>
+        <input type="submit" value="Нэвтрэх товч">
+    </form> <br><br>
+    <form>
+        <p>Санал асуулга</p>
+        1. Та ямар спорт сонирхдог вэ <br>
+        <input type="checkbox" name="sport" value="hulbumbug"> Хөл бөмбөг <br>
+        <input type="checkbox" name="sport" value="sags"> Сагсан бөмбөг <br>
+        <input type="checkbox" name="sport" value="bolivol"> Гар бөмбөг <br>
+        <input type="checkbox" name="sport" value="judo"> Жудо бөх <br>
+        <input type="checkbox" name="sport" value="chuluut"> Чөлөөт бөх <br>
+        <input type="checkbox" name="sport" value="undes"> Үндэсний бөх <br>
+
+        <p>2. Та хэддүгээр ангийн оюутан вэ</p>
+        <input type="radio" name="angi" value="1"> 1-р анги <br>
+        <input type="radio" name="angi" value="2"> 2-р анги <br>
+        <input type="radio" name="angi" value="3"> 3-р анги <br>
+        <input type="radio" name="angi" value="4"> 4-р анги <br>
+
+
+    </form>
+    <!--<select> нь drop-down буюу доош уналттай жагсаалт хийх -->
+    <h3>Сонголт хийх</h3>
+
+    <form action="http://muls.edu.mn">
+    <label for="car">Автомашин сонгох:</label>
+        <select id="car" name="car">
+            <option value="carina">Carina</option>
+            <option value="prius 10">Prius 10</option>
+            <option value="prius 11">prius 11</option>
+            <option value="prius 20">prius 20</option>
+            <option value="prius 30">prius 30</option>
+            <option value="corolla">Corolla</option>
+            <option value="allion">Allion</option>
+        </select>
+        <input type="submit" value="Энд дар">
+    </form>
+
+    <br><br>
+    <!-- multiple атрибутын тусламжтай олон элемент сонгох -->
+    <!-- Элемет -->
+    <form action="http://muls.edu.mn">
+    <label for="car">Автомашин сонгох:</label>
+        <select id="car" name="car" size="7" multiple>
+            <option value="carina">Carina</option>
+            <option value="prius 10">Prius 10</option>
+            <option value="prius 11">prius 11</option>
+            <option value="prius 20">prius 20</option>
+            <option value="prius 30">prius 30</option>
+            <option value="corolla">Corolla</option>
+            <option value="allion">Allion</option>
+            <!-- Элементүүдээс олон сонголт хийхдээ: "Ctrl + mouse" хослол -->
+        </select>
+        <input type="submit" value="Энд дар">
+    </form>
+    <br><br>
+    <!-- <datalist> тааг нь урьдчилан тодорхойлсон жагсаалтаас сонгогдсон элементийг <input> таагт зааж өгдөг -->
+    <!-- <input> таагийн list атрибут нь <datalist> таагийн id атрибуттай холбогддог -->
+    <form action="#">
+        <input list="surguuli" name="surguuli">
+        <datalist id="surguuli">
+            <option value="ХААИС">
+            <option value="МУИС">
+            <option value="МУБИС">
+            <option value="ШУТИС">
+            <option value="АУИС">
+            <option value="СУИС">
+        </datalist>
+        <input type="submit" value="Сонголт хийх"> <!-- <input> таагийг ашиглан button буюу товч хийх -->
+    </form>
+    <br>
+    <footer style="background-color: darkgreen;"> <!-- <footer> тааг нь баримтын хөл хэсгийг тодорхойлно-->
+        <p style="text-align: center; color: white;">&copy; Зохиогчийн эрх хуулиар хамгаалагдсан. 2020 он. Зохиогч: ПХ-ийн мэргэжлийн ангийн оюутан........</p>
+        <p style="text-align: center; color: white;">Холбоо барих утас: 77100077</p>
+    </footer>
+</body>
+</html>
